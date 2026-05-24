@@ -7,7 +7,7 @@
 ---
 
 ## 👩‍💻 About Me
-
+ 
 - 🎓 Final year **Software Engineering** student at **Multimedia University (MMU)**, Malaysia
 - 🤖 Currently building an **AI-Assisted Event Proposal Screening** system using RAG & LLM for my FYP
 - 🌱 Always learning — currently diving deeper into **backend dev**, **design patterns**, and **LLM applications**
