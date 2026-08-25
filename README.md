@@ -58,7 +58,7 @@ Network Engineering        ███████░░░░░  Lab-trained
 ## 📫 Reach Me
 
 - 📸 Instagram: [@lxnf.x](https://instagram.com/lxnf.x)
-- 📧 Professional Email: [Leenalsamman1999@gmail.com](mailto:Leenalsamman1999@gmail.com)
+- 📧 Email: [Leenalsamman1999@gmail.com](mailto:Leenalsamman1999@gmail.com)
 - 📧 Student Email: [1221308098@student.mmu.edu.my](mailto:1221308098@student.mmu.edu.my)
 ---
 
